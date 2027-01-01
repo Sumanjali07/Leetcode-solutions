@@ -260,6 +260,7 @@
 | [0035-search-insert-position](https://github.com/Sumanjali07/Leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sumanjali07/Leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Sumanjali07/Leetcode-solutions/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0278-first-bad-version](https://github.com/Sumanjali07/Leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/Sumanjali07/Leetcode-solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Sumanjali07/Leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [1201-ugly-number-iii](https://github.com/Sumanjali07/Leetcode-solutions/tree/master/1201-ugly-number-iii) |
@@ -1118,4 +1119,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sumanjali07/Leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Sumanjali07/Leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
